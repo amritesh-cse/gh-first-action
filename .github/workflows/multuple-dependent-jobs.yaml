@@ -1,0 +1,30 @@
+name: Multiple dependencies
+on: workflow_dispatch
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job Name
+        run: echo "Job 1"
+  job2:
+    needs: job1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job Name
+        run: echo "Job 2"
+  job3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job Name
+        run: echo "Job 3"
+  job4:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job Name
+        run: echo "Job 4"
+  job5:
+    needs: [job3, job4]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job Name
+        run: echo "Job 5"
