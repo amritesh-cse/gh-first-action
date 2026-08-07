@@ -5,15 +5,20 @@ on: workflow_dispatch
 jobs:
   first-job:
     runs-on: ubuntu-latest
+    
     steps:
       - name: Print first greeting
         run: echo "Hello Aman!"
+      
       - name: Print second greeting
         run: echo "Hello Raj!"
+  
   second-job:
     runs-on: ubuntu-latest
+    
     steps:
       - name: Print first goodbye
         run: echo "Bye Aman!!"
+      
       - name: Print second goodbye
         run: echo "Bye Raj!!"        
