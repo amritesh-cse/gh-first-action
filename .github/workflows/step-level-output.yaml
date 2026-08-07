@@ -1,0 +1,16 @@
+name: step-level-output
+on: workflow_dispatch
+jobs:
+  share-data:
+    runs-on: ubuntu-latest
+    steps:
+      # 1. The producing step MUST have an 'id'
+      - name: Generate Value
+        id: producer_step
+        run: |
+          echo "my_result=success" >> "$GITHUB_OUTPUT"
+
+      # 2. Consuming step references the producing step's id
+      - name: Consume Value
+        run: |
+          echo "The status was: ${{ steps.producer_step.outputs.my_result }}"
