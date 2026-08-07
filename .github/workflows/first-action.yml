@@ -11,8 +11,8 @@ jobs:
         run: echo $GITHUB_OUTPUT
       - name: store an output
         run: |
-            "'label1=amritesh' >> $GITHUB_OUTPUT" 
-            "'label2=chandan' >> $GITHUB_OUTPUT"
+            echo "my_var1=Hello" >> "$GITHUB_OUTPUT"
+            echo "my_var2=World" >> "$GITHUB_OUTPUT"
       - name: print already stored content in output file
         run: cat $GITHUB_OUTPUT
       - name: Print first greeting
