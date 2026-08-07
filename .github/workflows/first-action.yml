@@ -8,7 +8,7 @@ jobs:
     
     steps:
       - name: Print github output file path
-        run: echo '$GITHUB_OUTPUT'
+        run: echo $GITHUB_OUTPUT
       - name: Print first greeting
         run: echo "Hello Aman!"
       
