@@ -1,8 +1,10 @@
 name: Sample PPT YAML
 
 on:
-  issues:
-    types: [opened, edited]
+  push:
+    branches: [main]
+    paths: ['src/**']
+    tags: ['v1.**']
 
       
   workflow_dispatch: 
