@@ -1,14 +1,8 @@
 name: Sample PPT YAML
 
 on:
-  push:
-    branches:
-      - main
-      - 'releases/**'
-    paths:
-      - '**.js'
-    tags:
-      - v1.**
+  issues:
+    types: [opened, edited]
 
       
   workflow_dispatch: 
