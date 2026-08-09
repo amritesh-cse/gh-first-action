@@ -1,10 +1,11 @@
 name: Sample PPT YAML
 
 on:
-  push:
+  pull_request:
+    types: [opened, synchronize]
     branches: [main]
-    paths: ['src/**']
-    tags: ['v1.**']
+    paths: ['package.json']
+
 
       
   workflow_dispatch: 
