@@ -9,6 +9,9 @@ on:
       - '**.js'
     tags:
       - v1.**
+
+      
+  workflow_dispatch: 
     
 
 jobs:
