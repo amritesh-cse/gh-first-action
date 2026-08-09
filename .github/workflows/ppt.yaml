@@ -1,0 +1,21 @@
+name: Sample PPT YAML
+
+on:
+  push:
+    branches:
+      - main
+      - 'releases/**'
+    paths:
+      - '**.js'
+    tags:
+      - v1.**
+    
+
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job 1
+        run: echo "Job 1"
+
+        
