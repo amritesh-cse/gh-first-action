@@ -1,15 +1,13 @@
 name: Sample PPT YAML
 
-on:
-  pull_request:
-    types: [opened, synchronize]
-    branches: [main]
-    paths: ['package.json']
+on: 
+  issues:
+    types:
+      - opened
+      - edited
 
 
-      
-  workflow_dispatch: 
-    
+
 
 jobs:
   job-1:
