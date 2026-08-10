@@ -1,0 +1,19 @@
+name: Sample PPT YAML
+
+on: workflow_dispatch
+
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job 1
+        run: echo "Job 1"
+        
+  job-2:
+    needs: job-1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job 2
+        run: echo "Job 2"
+
+        
